@@ -94,7 +94,7 @@ food = "pasta";
  
 ## Loops and conditionals
  
-For loops work as standard - with a declarations, condition and increment, ie:
+For loops work as standard - with a declaration, condition and increment, ie:
  
 ```
 //For loop with scope
