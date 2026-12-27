@@ -37,7 +37,7 @@ Huffle still has a long way to go before becoming a fully fledged and useful lan
 
 I will update this as the project progresses. 
 
-# Usage
+# Installation
 
 Huffle requires SFML as a dependancy to handle graphics programming. On linux, first compile the interpreter:
 
