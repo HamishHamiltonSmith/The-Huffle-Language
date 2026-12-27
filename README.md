@@ -39,13 +39,13 @@ I will update this as the project progresses.
 
 # Usage
 
-Huffle requires SFML as a dependancy to handle graphics programming. On linux you can compile simply using:
+Huffle requires SFML as a dependancy to handle graphics programming. On linux, first compile the interpreter:
 
 `g++ interpreter.cpp -std=c++20 [SFML flags]`
 
-Then to run huffle code, execute with a file parameter, eg:
+To run huffle code, execute the interpreter with a file parameter, eg:
 
-`./a.out filename.huff/.txt`
+`./a.out filename.huff`
 
 # Documentation
 
