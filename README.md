@@ -39,9 +39,9 @@ I will update this as the project progresses.
 
 # Usage
 
-At the moment huffle has no dependencies and no cmake build system - all you need is a c++20 compiler. On linux you can compile simply using:
+Huffle requires SFML as a dependancy to handle graphics programming. On linux you can compile simply using:
 
-`g++ interpreter.cpp -std=c++20`
+`g++ interpreter.cpp -std=c++20 [SFML flags]`
 
 Then to run huffle code, execute with a file parameter, eg:
 
