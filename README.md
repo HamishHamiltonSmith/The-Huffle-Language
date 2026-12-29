@@ -10,7 +10,7 @@
 
 # About
 
-Huffle is an imperative interpreted programming language built with C++, designed to seamlessly bind graphics with logic. I created it as a way of combining the utilities of JavaScript and markup like HTML (a bit like modern JSX). It features:
+Huffle is an imperative interpreted programming language built with C++, designed to seamlessly bind graphics with logic. I created it as an attempt to combining the utilities of JavaScript with markups like HTML (a bit like modern JSX does). It features:
 - Simple GUI Controls (through SFML)
 - For & While loops
 - Conditionals
@@ -23,34 +23,28 @@ Huffle is an imperative interpreted programming language built with C++, designe
 
 # Roadmap
 
-Huffle still has a long way to go before becoming a fully fledged and useful langauge. In the future I plan to use it as part of HALEX web infastructure - a sort of internet clone I am working on, but for now this repo has simply the core language features along with core graphics functionality. Future expansions could include:
+I have currently put Huffle's development on hold, but future expansions could include:
 
-- Add arrays + potentially other containers
-- Improve error reporting :heavy_exclamation_mark:
-- Add more GUI controls (via SFML) :computer:
-- Add module system for file inclusion 
-- Build up standard library with more naitive functions
-- Improve type system
-- Scoping 
-- Add cmake build system
-
-I will update this as the project progresses. 
+- Arrays + potentially other collection types
+- Improved error reporting :heavy_exclamation_mark:
+- More GUI controls:computer:
+- A package management system
+- An expanded standard library with more naitive functions
+- An improved type system
+- Advacned scoping and cleanup system
+- A build system
 
 # Installation
 
 Huffle requires SFML as a dependancy to handle graphics programming. On linux, first compile the interpreter:
 
-`g++ interpreter.cpp -std=c++20 [SFML flags]`
+`g++ interpreter.cpp -std=c++20 -lsfml-graphics -lsfml-window -lsfml-system`
 
 To run huffle code, execute the interpreter with a file parameter, eg:
 
 `./a.out filename.huff`
 
-# Documentation
-
-I will release a proper docs page in the future, but for now here are the basics:
-**Note semi-colons are required**
-
+# Basic Usage
 
 ## Input/Output
 
