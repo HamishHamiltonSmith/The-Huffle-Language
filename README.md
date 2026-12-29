@@ -2,7 +2,7 @@
 
 # Overview
 
-Huffle is an imperative interpreted programming language built with C++, designed to seamlessly bind graphics with logic. I created it as an attempt to combining the utilities of JavaScript with markups like HTML (a bit like modern JSX does). It features:
+Huffle is an imperative interpreted programming language built with C++, designed to seamlessly bind graphics programming with imperative logic. I created it as an attempt to combining the utilities of JavaScript with markups like HTML (a bit like modern JSX does). It features:
 - Simple GUI Controls (through SFML)
 - Iteration
 - Conditional Evaluation
