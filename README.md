@@ -225,8 +225,8 @@ To begin a comment, use a `//` token. Each comment can only span a single line.
 Huffle classifies errors into three categories:
 * Unexpected sequence (syntax) errors
 * Parse errors
-* 
-* Runtime Errors
+* Cast errors
+* Runtime errors
 In most cases, the Huffle interpreter can specify the line number of your program error.
 
 # Roadmap
