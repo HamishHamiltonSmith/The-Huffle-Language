@@ -1,14 +1,6 @@
 ![LOGO](https://github.com/HamishHamiltonSmith/Huffle/blob/main/assets/banner.png)
 
-
-# Contents
-
-- ***[About](#about)***
-- ***[Roadmap](#roadmap)***
-- ***[Usage](#usage)***
-- ***[Documentation](#documentation)***
-
-# About
+# Overview
 
 Huffle is an imperative interpreted programming language built with C++, designed to seamlessly bind graphics with logic. I created it as an attempt to combining the utilities of JavaScript with markups like HTML (a bit like modern JSX does). It features:
 - Simple GUI Controls (through SFML)
