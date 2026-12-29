@@ -13,7 +13,7 @@ Huffle is a simple, imperative programming language built with C++. It was desig
 The interpreter architecture of Huffle is based off a Java language called Lox. [Check it out here!](https://www.craftinginterpreters.com/the-lox-language.html)
 
 # Example Program
-## example.huff
+### example.huff
 ```
 // Move a red square around by typing distances
 udv window = page();
@@ -34,7 +34,7 @@ while (true) {
     x = x + toNum(dx);
 }
 ```
-
+### output
 
 
 
