@@ -68,7 +68,7 @@ Every time you add something to a page, call `updatePage(window)` to see your ch
 ```
 udv window = page();
 while (true) {
-  updatePage();
+  updatePage(window);
 }
 ```
 
