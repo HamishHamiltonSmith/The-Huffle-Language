@@ -120,7 +120,7 @@ if (pet == "dogs") {
  
 ## Functions
  
-Functions now have return values, and can take parameters, including other functions! Here is a basic example:
+Functions support return values and can take parameters, including other functions. Here is a basic example:
  
 ```
 func multiply(n1,n2) {
@@ -140,8 +140,5 @@ leave() - exits program
 type( arg ) - gets type of argument (see c++ type codes)
 length( str ) - gets length of string as double
 ```
- 
- 
-There is a quick walkthough for getting started, soon there will be more detailed documentation!
 
 
