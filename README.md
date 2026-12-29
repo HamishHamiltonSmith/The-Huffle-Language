@@ -114,7 +114,7 @@ if (pet == "dogs") {
 }
 ```
  
-## Functions
+## Used-defined Functions
  
 Functions support return values and can take parameters, including other functions. Here is a basic example:
  
@@ -127,14 +127,24 @@ out(multiply(10,5));
 ```
 
 ## Naitive functions
+### Type Operations
 
 ```
-toStr( arg ) - attempts to convert type to string
-toNum( arg ) - attempts to convert type to double
-contains( str1, str2 ) - checks if a string contains another string
-leave() - exits program
-type( arg ) - gets type of argument (see c++ type codes)
-length( str ) - gets length of string as double
+toStr( arg ) - convert type to string
+toNum( arg ) - cconvert type to double
+type( arg ) - fetch type of argument (based on C++ type codes)
 ```
 
+### String utilities
+
+```
+contains( str1, str2 ) - check if str2 is a substring of str1
+length( str ) - get length of string as double
+```
+
+### Execution
+
+```
+leave() - exit the program
+```
 
