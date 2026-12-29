@@ -34,7 +34,7 @@ while (true) {
     x = x + toNum(dx);
 }
 ```
-### Output
+### Output after entering 20
 ![Output](https://github.com/HamishHamiltonSmith/Huffle/blob/main/assets/example_output.png)
 
 
