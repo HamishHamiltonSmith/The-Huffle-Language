@@ -13,9 +13,12 @@ Huffle is a simple, imperative programming language built with C++. It was desig
 - Arithmetic and logical evaluation
 - Variables
 
+# Example Program
+
+
 # Installation
 ## Linux
-Huffle requires SFML as a dependency to handle graphics programming. [See the SFML installation guide](https://www.sfml-dev.org/tutorials/3.1/getting-started/linux/#installing-sfml). Using apt, run:
+Huffle requires SFML 2.0 as a dependency to handle graphics programming. [See the SFML installation guide](https://www.sfml-dev.org/download/sfml/2.0/#linux). Using apt, run:
 
 ```sudo apt-get install libsfml-dev```
 
