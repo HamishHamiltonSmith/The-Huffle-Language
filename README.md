@@ -161,6 +161,10 @@ leave() - exit the program
 sleep( n ) - pause execution for n milliseconds
 ```
 
+## Comments
+
+To begin a comment, use a `//` token. Each comment can only span a single line.
+
 ## Error Reporting 
 
 # Roadmap
