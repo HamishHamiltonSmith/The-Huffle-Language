@@ -178,7 +178,7 @@ out(multiply(10,5));
 
 ```
 pow( n1, n2 ) - raise a double (n1) to the power of a double (n2)
-sqrt( arg ) - take the square root of a double
+sqrt( n1, n2 ) - take the n2th root of n1 (both doubles)
 sin( arg )  - sine of a double (radians)
 cos( arg )  - cosine of a double (radians)
 tan( arg )  - tangent of a double (radians)
@@ -208,7 +208,7 @@ type( arg ) - fetch type of argument (based on C++ type codes)
 
 ```
 contains( str1, str2 ) - check if str2 is a substring of str1
-length( str ) - get length of string as double
+len( str ) - get length of string as double
 ```
 
 ### Execution
