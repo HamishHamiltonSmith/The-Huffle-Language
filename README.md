@@ -10,8 +10,8 @@
 
 # About
 
-Huffle is a programming language built with c++, made for building general purpose (and soon HALEX) applications. Currently it includes:
-
+Huffle is an imperative programming language built with C++, designed to seamlessly bind graphics with logic. I created it as a way of combining the utilities of JavaScript and markup like HTML (a bit like modern JSX). It features:
+- Simple GUI Controls (through SFML)
 - For & While loops
 - Conditionals
 - Functions (naitive and user defined)
@@ -19,7 +19,6 @@ Huffle is a programming language built with c++, made for building general purpo
 - Type conversions
 - Arithmetic and logical evaluation
 - Variables
-- Simple GUI Controls
 
 
 # Roadmap
