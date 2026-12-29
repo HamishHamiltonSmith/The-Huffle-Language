@@ -13,19 +13,6 @@ Huffle is a simple, imperative programming language built with C++. It was desig
 - Arithmetic and logical evaluation
 - Variables
 
-# Roadmap
-
-I have currently put Huffle's development on hold, but future expansions could include:
-
-- Arrays + potentially other collection types
-- Improved error reporting :heavy_exclamation_mark:
-- More GUI controls:computer:
-- A package management system
-- An expanded standard library with more naitive functions
-- An improved type system
-- Advacned scoping and cleanup system
-- A build system
-
 # Installation
 ## Linux
 Huffle requires SFML as a dependency to handle graphics programming. [See the SFML installation guide](https://www.sfml-dev.org/tutorials/3.1/getting-started/linux/#installing-sfml). Using apt, run:
@@ -173,4 +160,15 @@ sleep( n ) - pause execution for n milliseconds
 
 ## Error Reporting 
 
+# Roadmap
 
+I have currently put Huffle's development on hold, but future expansions could include:
+
+- Arrays + potentially other collection types
+- Improved error reporting :heavy_exclamation_mark:
+- More GUI controls:computer:
+- A package management system
+- An expanded standard library with more naitive functions
+- An improved type system
+- Advacned scoping and cleanup system
+- A build system
