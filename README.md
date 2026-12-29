@@ -2,7 +2,7 @@
 
 # Overview
 
-Huffle is an imperative interpreted programming language built with C++, designed to seamlessly bind graphics programming with imperative logic. I created it as an attempt to combining the utilities of JavaScript with markups like HTML (a bit like modern JSX does). It features:
+Huffle is a highly portable, imperative programming language built with C++. It was designed to seamlessly bind graphics programming with imperative logic. I created it as an attempt to combining the utilities of JavaScript with markups like HTML (a bit like modern JSX does). It features:
 - Simple GUI Controls (through SFML)
 - Iteration
 - Conditional Evaluation
@@ -27,13 +27,13 @@ I have currently put Huffle's development on hold, but future expansions could i
 - A build system
 
 # Installation
-
-Huffle requires SFML as a dependancy to handle graphics programming. [See the SFML installation guide.](https://www.sfml-dev.org/download/) On linux, first compile the interpreter:
-
-`g++ interpreter.cpp -std=c++20 -lsfml-graphics -lsfml-window -lsfml-system`
+## Linux
+Huffle requires SFML as a dependency to handle graphics programming. [See the SFML installation guide](https://www.sfml-dev.org/tutorials/3.1/getting-started/linux/#installing-sfml). Using apt, run:
+`sudo apt-get install libsfml-dev`
+Then compile the interpreter found in `src/`:
+`g++ interpreter.cpp -std=c++20 -lsfml-graphics -lsfml-window -lsfml-system -o `
 
 To run huffle code, execute the interpreter with a file parameter, eg:
-
 `./a.out filename.huff`
 
 # Basic Usage
