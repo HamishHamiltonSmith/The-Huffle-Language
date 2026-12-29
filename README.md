@@ -4,6 +4,7 @@
 
 Huffle is a highly portable, imperative programming language built with C++. It was designed to seamlessly bind graphics programming with imperative logic. I created it as an attempt to combining the utilities of JavaScript with markups like HTML (a bit like modern JSX does). It features:
 - Simple GUI Controls (through SFML)
+- Comprehensive Syntax/Cast/Parse/Runtime error reporting with line flagging
 - Iteration
 - Conditional Evaluation
 - Simple User-defined Functions (naitive and user defined)
@@ -11,7 +12,6 @@ Huffle is a highly portable, imperative programming language built with C++. It 
 - Type conversions
 - Arithmetic and logical evaluation
 - Variables
-
 
 # Roadmap
 
@@ -40,7 +40,7 @@ To run huffle code, execute the interpreter with a file parameter, eg:
 
 ```./huffle filename.huff```
 
-# Basic Usage
+# Basic Documentation
 
 ## Input/Output
 
@@ -126,7 +126,29 @@ func multiply(n1,n2) {
 out(multiply(10,5));
 ```
 
-## Naitive functions
+## Mathematics
+### Powers, Trigonometry & Logarithms
+
+```
+pow( n1, n2 ) - raise a double (n1) to the power of a double (n2)
+sqrt( arg ) - take the square root of a double
+sin( arg )  - sine of a double (radians)
+cos( arg )  - cosine of a double (radians)
+tan( arg )  - tangent of a double (radians)
+asin( arg ) - arc sine of a double (radians)
+acos( arg ) - arc cosine of a double (radians)
+atan( arg ) - arc tangent of a double (radians)
+```
+
+### Decimal Manipulation
+
+```
+round( arg ) - round a double
+floor( arg ) - floor a double
+ceil( arg ) - ceil a double
+```
+
+## Other Naitive functions
 ### Type Operations
 
 ```
@@ -146,5 +168,9 @@ length( str ) - get length of string as double
 
 ```
 leave() - exit the program
+sleep( n ) - pause execution for n milliseconds
 ```
+
+## Error Reporting 
+
 
