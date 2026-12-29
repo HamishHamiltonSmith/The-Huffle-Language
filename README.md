@@ -235,7 +235,7 @@ I have currently put Huffle's development on hold, but future expansions could i
 
 - Arrays + potentially other collection types
 - Improved error reporting :heavy_exclamation_mark:
-- More GUI controls:computer:
+- More GUI controls :computer:
 - A package management system
 - An expanded standard library with more naitive functions
 - An improved type system
