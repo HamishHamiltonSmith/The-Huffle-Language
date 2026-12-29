@@ -3,17 +3,39 @@
 # Overview
 
 Huffle is a simple, imperative programming language built with C++. It was designed to seamlessly bind graphics programming with imperative logic. I created it as an attempt to combining the utilities of JavaScript with markups like HTML (a bit like modern JSX does). It features:
-- Simple GUI Controls (through SFML)
-- Comprehensive Syntax/Cast/Parse/Runtime error reporting with line flagging
-- Iteration
-- Conditional Evaluation
-- Simple User-defined Functions (naitive and user defined)
-- I/O
-- Type conversions
-- Arithmetic and logical evaluation
-- Variables
+- Simple GUI controls (through SFML 2.0)
+- Syntax/Cast/Parse/Runtime error reporting with line flagging
+- Variables, Type conversions, I/O
+- Iteration & conditional evaluation
+- Simple user-defined functions
+- Naitive functions for mathematics, control flow and more (mostly C++ Bindings)
+  
+The interpreter architecture of Huffle is based off a Java language called Lox. [Check it out here!](https://www.craftinginterpreters.com/the-lox-language.html)
 
 # Example Program
+
+```
+// Move a red square around by typing distances
+udv window = page();
+udv x = 450;
+udv y = 200;
+
+while (true) {
+    // Paint over the window, then draw the square in its new position
+    RECT(window, 255, 255, 255, 1000, 500, 0, 0);
+    RECT(window, 220, 50, 50, 100, 100, x, y);
+    TEXT(window, "Square is at x = " + toStr(x) + ", y = " + toStr(y), 20, 20, 20);
+    updatePage(window);
+
+    udv dx = in("Move right by (q to quit): ");
+    if (dx == "q") {
+        leave();
+    }
+    x = x + toNum(dx);
+}
+```
+
+
 
 
 # Installation
@@ -31,6 +53,34 @@ To run huffle code, execute the interpreter with a file parameter, eg:
 ```./huffle filename.huff```
 
 # Basic Documentation
+
+## Graphics
+
+### Creating a page
+To define a page, use the `page` function and assign an access variable. I.e:
+
+```
+udv window = page();
+```
+
+Every time you add something to a page, call `updatePage(window)` to see your changes. 
+
+### Drawing Rectangles
+Use `RECT(window, r, g, b, width, height, posX, posY)` to draw a rectangle on `window`.
+
+```
+// Clear the window and draw a red rectangle at position x, y
+udv window = page();
+udv x = 200;
+udv y = 100;
+RECT(window, 255, 255, 255, 1000, 500, 0, 0);
+RECT(window, 220, 50, 50, 100, 100, x, y);
+updatePage(window);
+```
+
+### Writing Text
+Use `TEXT(window, text, posX, posY, fontSize)` to draw text to `window`.
+
 
 ## Input/Output
 
@@ -106,7 +156,7 @@ if (pet == "dogs") {
  
 ## Used-defined Functions
  
-Functions support return values and can take parameters, including other functions. Here is a basic example:
+Functions support return values and can take parameters. Here is a basic example:
  
 ```
 func multiply(n1,n2) {
@@ -158,7 +208,6 @@ length( str ) - get length of string as double
 
 ```
 leave() - exit the program
-sleep( n ) - pause execution for n milliseconds
 ```
 
 ## Comments
@@ -166,6 +215,12 @@ sleep( n ) - pause execution for n milliseconds
 To begin a comment, use a `//` token. Each comment can only span a single line.
 
 ## Error Reporting 
+Huffle classifies errors into three categories:
+* Unexpected sequence (syntax) errors
+* Parse errors
+* 
+* Runtime Errors
+In most cases, the Huffle interpreter can specify the line number of your program error.
 
 # Roadmap
 
