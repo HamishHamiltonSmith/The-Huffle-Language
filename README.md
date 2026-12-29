@@ -63,7 +63,14 @@ To define a page, use the `page` function and assign an access variable. I.e:
 udv window = page();
 ```
 
-Every time you add something to a page, call `updatePage(window)` to see your changes. 
+Every time you add something to a page, call `updatePage(window)` to see your changes. To keep a page open, use a `while` loop. I.e:
+
+```
+udv window = page();
+while (true) {
+  updatePage();
+}
+```
 
 ### Drawing Rectangles
 Use `RECT(window, r, g, b, width, height, posX, posY)` to draw a rectangle on `window`.
