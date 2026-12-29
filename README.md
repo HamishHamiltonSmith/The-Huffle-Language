@@ -31,13 +31,14 @@ I have currently put Huffle's development on hold, but future expansions could i
 Huffle requires SFML as a dependency to handle graphics programming. [See the SFML installation guide](https://www.sfml-dev.org/tutorials/3.1/getting-started/linux/#installing-sfml). Using apt, run:
 
 ```sudo apt-get install libsfml-dev```
-Then compile the interpreter found in `src/`:
 
-```g++ interpreter.cpp -std=c++20 -lsfml-graphics -lsfml-window -lsfml-system -o ```
+Then compile the interpreter found under `src/`:
+
+```g++ interpreter.cpp -std=c++20 -lsfml-graphics -lsfml-window -lsfml-system -o huffle```
 
 To run huffle code, execute the interpreter with a file parameter, eg:
 
-```./a.out filename.huff```
+```./huffle filename.huff```
 
 # Basic Usage
 
